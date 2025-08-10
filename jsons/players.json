@@ -1,0 +1,22 @@
+[
+  {
+    "name":"Michal jordan",
+    "birth_year":1960,
+    "team":"Bulls"
+  },
+  {
+    "name":"Magic johnson",
+    "birth_year":1958,
+    "team":"Lakers"
+  },
+  {
+    "name":"Larry bird",
+    "birth_year":1958,
+    "team":"Boston"
+  },
+  {
+    "name":"James worthy",
+    "birth_year":1964,
+    "team":"Lakers"
+  }
+]

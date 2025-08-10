@@ -1,0 +1,106 @@
+[{
+  "_id": {
+    "$oid": "61f902ae9a4f4cedae5ae014"
+  },
+  "name": "Vanila cake",
+  "cal": 4000,
+  "price": 100,
+  "img_url": "https://images.pexels.com/photos/3081657/pexels-photo-3081657.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+},
+{
+  "_id": {
+    "$oid": "61f902ae9a4f4cedae5ae015"
+  },
+  "name": "Pasta",
+  "cal": 500,
+  "price": 35,
+  "img_url": "https://images.pexels.com/photos/4748542/pexels-photo-4748542.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+},
+{
+  "_id": {
+    "$oid": "61f902ae9a4f4cedae5ae016"
+  },
+  "name": "Salad",
+  "cal": 300,
+  "price": 35,
+  "img_url": "https://images.pexels.com/photos/8385550/pexels-photo-8385550.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+},
+{
+  "_id": {
+    "$oid": "61f902ae9a4f4cedae5ae017"
+  },
+  "name": "Chocolate cake",
+  "cal": 800,
+  "price": 35,
+  "img_url": "https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+},
+{
+  "_id": {
+    "$oid": "61f91f71853cc7b72f56d49c"
+  },
+  "name": "Pizza",
+  "cal": 1000,
+  "price": 40,
+  "img_url": "https://images.pexels.com/photos/208537/pexels-photo-208537.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61f922ece5a66028a5360e8b"
+  },
+  "name": "burger",
+  "cal": 900,
+  "price": 50,
+  "img_url": "https://cdn.pixabay.com/photo/2017/12/09/23/04/bread-3008950_960_720.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61ff89d45ac245ba0d6be22a"
+  },
+  "name": "Hot chips",
+  "cal": 850,
+  "price": 15,
+  "img_url": "https://images.pexels.com/photos/2271110/pexels-photo-2271110.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61ff95713b98901995d14b6b"
+  },
+  "name": "Hummus",
+  "cal": 850,
+  "price": 35,
+  "img_url": "https://images.pexels.com/photos/9304931/pexels-photo-9304931.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61ff95bc3b98901995d14b6d"
+  },
+  "name": "Admami",
+  "cal": 350,
+  "price": 35,
+  "img_url": "https://images.pexels.com/photos/3338497/pexels-photo-3338497.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61ff95fe3b98901995d14b6f"
+  },
+  "name": "Shaoarma",
+  "cal": 750,
+  "price": 45,
+  "img_url": "https://images.pexels.com/photos/11025876/pexels-photo-11025876.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "61ff962f3b98901995d14b71"
+  },
+  "name": "Sushi",
+  "cal": 450,
+  "price": 40,
+  "img_url": "https://images.pexels.com/photos/5900774/pexels-photo-5900774.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+  "__v": 0
+}]
